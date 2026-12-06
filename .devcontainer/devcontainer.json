@@ -6,7 +6,8 @@
       "extensions": [
         "oven.bun-vscode",
         "esbenp.prettier-vscode",
-        "task.vscode-task"
+        "task.vscode-task",
+        "ritwickdey.liveserver"
       ]
     }
   },
