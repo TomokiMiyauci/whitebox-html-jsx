@@ -1,4 +1,4 @@
-import type { Scheduler } from "./effect";
+import type { Scheduler } from "./effect.ts";
 
 /** Runs scheduled tasks in a microtask and deduplicates identical tasks. */
 export class MicrotaskScheduler implements Scheduler {
