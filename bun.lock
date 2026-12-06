@@ -1,0 +1,32 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "@miyauci/html-jsx": "npm:@jsr/miyauci__html-jsx@^0.1",
+        "@whitebox/core": "npm:@jsr/whitebox__core@^0.4",
+      },
+      "devDependencies": {
+        "@types/bun": "^1.4.5",
+      },
+    },
+  },
+  "packages": {
+    "@jsr/miyauci__tree-reconciler": ["@jsr/miyauci__tree-reconciler@0.1.0", "https://npm.jsr.io/~/11/@jsr/miyauci__tree-reconciler/0.1.0.tgz", {}, "sha512-iCNppcbVpDEmfoBOHJlsRrzPs3knOqxv1G0B7zgh/cByCnCDyerjSds0YDDC9jPSEj8mq8nXFoo4Ac7IpONw8A=="],
+
+    "@miyauci/html-jsx": ["@jsr/miyauci__html-jsx@0.1.0", "https://npm.jsr.io/~/11/@jsr/miyauci__html-jsx/0.1.0.tgz", { "dependencies": { "@jsr/miyauci__tree-reconciler": "^0.1.0" } }, "sha512-wFkJPy3pqz/7ss+zwA/A0PULZzX5Wli58b6NQudnw6efo4D8RsF7JWq8yqjeVEU2CUCRSy/KKWhNfv7AkH6ZyA=="],
+
+    "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
+
+    "@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
+
+    "@whitebox/core": ["@jsr/whitebox__core@0.4.2", "https://npm.jsr.io/~/11/@jsr/whitebox__core/0.4.2.tgz", { "dependencies": { "signal-polyfill": "^0.2.2" } }, "sha512-iFe/uiGKHATI6pBWfK/k5X6JWq5OZ4yrxSaJVcAomMqAnpo7sCtoT57eIIv4Sf5W8yARcD/LzzbbbSddagZE1w=="],
+
+    "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
+
+    "signal-polyfill": ["signal-polyfill@0.2.3", "", {}, "sha512-9lnybFqkhtuH5xJ0IoRMs+k0HhiNEHAqcedRL2gKGI9bLyPWqlhrNSXTi8PRTwx5XiMktQh954gR5q3dBimwXA=="],
+
+    "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+  }
+}

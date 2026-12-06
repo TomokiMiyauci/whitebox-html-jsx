@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@miyauci/html-jsx": "npm:@jsr/miyauci__html-jsx@^0.1",
+    "@whitebox/core": "npm:@jsr/whitebox__core@^0.4"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  }
+}
