@@ -2,6 +2,9 @@ import { Effect, Scheduler } from "./effect.ts";
 import { MicrotaskScheduler } from "./scheduler.ts";
 import { Renderer, type Child } from "@miyauci/html-jsx";
 
+/**
+ * Represents one or more children.
+ */
 export type Children = Child | Child[];
 
 /**
@@ -15,6 +18,15 @@ export interface CustomElementCallbacks {
   disconnectedCallback?(): void;
 }
 
+/**
+ * Defines the view for a custom element.
+ *
+ * The rendering function receives the custom element instance as props
+ * and returns the children to render.
+ *
+ * @param fn A function that returns the view for the custom element.
+ * @returns A class decorator that registers the view.
+ */
 export function view<
   T extends new (...args: any[]) => Element & CustomElementCallbacks,
 >(fn: (props: InstanceType<T>) => Children): (constructor: T) => T {
