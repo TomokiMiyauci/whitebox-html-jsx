@@ -33,3 +33,10 @@ tasks:
       COVERAGE_DIR: "{{.COVERAGE_DIR}}"
     cmds:
       - bun test --coverage --coverage-reporter=lcov --coverage-dir={{.COVERAGE_DIR}}
+    silent: true
+
+  publish:
+    desc: Publish to JSR
+    cmds:
+      - bunx jsr publish
+    silent: true
