@@ -32,8 +32,9 @@ export function view<
 >(fn: (props: InstanceType<T>) => Children): (constructor: T) => T {
   return (constructor) => {
     return class extends constructor {
-      #schedular: Scheduler = new MicrotaskScheduler();
+      readonly #schedular: Scheduler = new MicrotaskScheduler();
       #effect?: Effect;
+      #renderer?: Renderer;
 
       override connectedCallback(): void {
         if (this.#effect) {
@@ -43,8 +44,7 @@ export function view<
         }
 
         const host = this.shadowRoot ?? this;
-
-        const renderer = new Renderer(host);
+        const renderer = (this.#renderer ??= new Renderer(host));
 
         const action = (): void => {
           const node = fn(this as InstanceType<T>);
