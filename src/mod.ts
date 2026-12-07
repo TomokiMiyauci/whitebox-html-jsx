@@ -1,1 +1,5 @@
-export { view } from "./decorator.ts";
+export {
+  view,
+  type Children,
+  type CustomElementCallbacks,
+} from "./decorator.ts";
